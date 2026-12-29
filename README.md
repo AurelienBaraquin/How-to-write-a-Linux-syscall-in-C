@@ -1,5 +1,7 @@
 # How I wrote a system call for Linux
 
+Based on Stephen Brennan's tutorial, [Write a System Call](https://brennan.io/2016/11/14/kernel-dev-ep3/). These are my notes from following it.
+
 > *Note* :
 >
 > I did it on ARCH Linux with Linux kernel 5.14.6-arch1-1.
